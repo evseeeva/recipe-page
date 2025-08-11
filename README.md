@@ -2,4 +2,4 @@
 
 Frontend mentor challenge #4  
 ![Design preview](design/preview.jpg)
-[Live preview]()
+[Live preview](https://recipe-page-chi-indol.vercel.app/)
